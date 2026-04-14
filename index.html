@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Assignment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Student Result System -->
+<div class="container">
+<h2>Student Result System</h2>
+
+<input type="text" id="studentName" placeholder="Student Name">
+<input type="number" id="mathMarks" placeholder="Math Marks">
+<input type="number" id="scienceMarks" placeholder="Science Marks">
+
+<button onclick="generateResult()">Check Result</button>
+
+<div id="displayArea"></div>
+</div>
+
+
+<!-- Online Store Cart Total -->
+<div class="container">
+<h2>Online Store Cart Total</h2>
+<p id="storeTotal"></p>
+</div>
+
+
+<!-- Login System -->
+<div class="container">
+<h2>Login System</h2>
+
+<input type="email" id="email" placeholder="Enter Email">
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="loginCheck()">Login</button>
+
+<p id="message"></p>
+</div>
+
+
+<!-- Product Stock Checker -->
+<div class="container">
+<h2>Product Stock Checker</h2>
+<div id="products"></div>
+</div>
+
+
+<!-- User Search Feature -->
+<div class="container">
+<h2>User Search Feature</h2>
+
+<input type="text" id="searchInput">
+<button onclick="searchUser()">Search</button>
+
+<p id="searchResult"></p>
+</div>
+
+
+<!-- Discount System -->
+<div class="container">
+<h2>Discount System</h2>
+
+<input type="number" id="billAmount">
+
+<select id="member">
+<option value="yes">Member</option>
+<option value="no">Non Member</option>
+</select>
+
+<button onclick="applyDiscount()">Calculate</button>
+
+<p id="discountResult"></p>
+</div>
+
+
+<!-- Bank Account System -->
+<div class="container">
+<h2>Bank Account System</h2>
+
+<input type="number" id="bankAmount">
+
+<button onclick="depositMoney()">Deposit</button>
+<button onclick="withdrawMoney()">Withdraw</button>
+
+<p id="balance"></p>
+</div>
+
+
+<!-- Car Showroom -->
+<div class="container">
+<h2>Car Showroom</h2>
+
+<button onclick="showCars()">Show Available Cars</button>
+
+<div id="carList"></div>
+</div>
+
+
+<!-- Dress Up Game -->
+<div class="container">
+<h2>Dress Up Game</h2>
+
+<img id="doll"
+src="https://img.joomcdn.net/4795e2b8cb82c3ce408c55db409f4b3dbb57f3e4_original.jpeg">
+
+<button onclick="changeDress(0)">Dress 1</button>
+<button onclick="changeDress(1)">Dress 2</button>
+<button onclick="changeDress(2)">Dress 3</button>
+
+</div>
+
+
+<!-- To-Do App -->
+<div class="container">
+
+<h2>To-Do App</h2>
+
+<input type="text" id="taskInput">
+
+<button onclick="addTask()">Add Task</button>
+
+<ul id="taskList"></ul>
+
+</div>
+
+
+<!-- Student Management -->
+<div class="container">
+
+<h2>Student Management System</h2>
+
+<input type="text" id="name">
+<input type="number" id="marks">
+
+<button onclick="addStudent()">Add Student</button>
+
+<button onclick="showTopper()">Topper</button>
+<button onclick="showFailList()">Fail List</button>
+<button onclick="showAllStudents()">Show All</button>
+
+<div id="output"></div>
+
+</div>
+
+
+<!-- Shopping Cart -->
+<div class="container">
+
+<h2>Shopping Cart</h2>
+
+<button onclick="addProduct('Apple',50)">Apple</button>
+<button onclick="addProduct('Banana',30)">Banana</button>
+<button onclick="addProduct('Mango',100)">Mango</button>
+
+<div id="cart"></div>
+
+<h3 id="cartTotal">Total: 0</h3>
+
+</div>
+
+
+<!-- Movie Recommendation -->
+<div class="container">
+
+<h2>Movie Recommendation</h2>
+
+<button onclick="showRecommended()">Recommended</button>
+<button onclick="showAllMovies()">All Movies</button>
+
+<div id="movieList"></div>
+
+</div>
+
+
+<!-- Attendance -->
+<div class="container">
+
+<h2>Attendance System</h2>
+
+<button onclick="markAttendance()">Generate</button>
+
+<h3 id="count">Present: 0</h3>
+
+<div id="studentList"></div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
